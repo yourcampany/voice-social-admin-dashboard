@@ -23,7 +23,11 @@
     const headers = new Headers(options.headers || {})
     headers.set("apikey", key)
     headers.set("Content-Type", "application/json")
-    headers.set("Authorization", `Bearer ${useSession && state.accessToken ? state.accessToken : key}`)
+    if (useSession && state.accessToken) {
+      headers.set("Authorization", `Bearer ${state.accessToken}`)
+    } else {
+      headers.delete("Authorization")
+    }
     const response = await fetch(`${url}${path}`, { ...options, headers })
     const payload = await response.json().catch(() => ({}))
     if (!response.ok) {
@@ -150,7 +154,7 @@
     $("environmentSelect").disabled = true
     $("environmentField").hidden = true
     $("supabaseUrl").value = config.supabaseUrl || "https://tiadwapduhfqgadwzobw.supabase.co"
-    $("supabaseKey").value = config.anonKey || ""
+    $("supabaseKey").value = config.apiKey || ""
     $("supabaseKey").readOnly = true
     setStatus("Productionの集計画面です。管理者アカウントでログインしてください。")
   } else {

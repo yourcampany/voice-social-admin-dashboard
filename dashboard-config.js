@@ -1,1 +1,1 @@
-window.VOICE_SOCIAL_DASHBOARD_CONFIG = {"productionOnly":true,"supabaseUrl":"https://tiadwapduhfqgadwzobw.supabase.co","anonKey":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRpYWR3YXBkdWhmcWdhZHd6b2J3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ5NjkwMzcsImV4cCI6MjExMDU0NTAzN30.JMvoT3aZR4EMCdsNFcMK-hSuzdxZ1BqqzgoCeuK5ghE"};
+window.VOICE_SOCIAL_DASHBOARD_CONFIG = {"productionOnly":true,"supabaseUrl":"https://tiadwapduhfqgadwzobw.supabase.co","apiKey":"sb_publishable_6uZ6ktaM5NtbGkWmI0jVPA_UokoBw-7"};
