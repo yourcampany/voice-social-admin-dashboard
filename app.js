@@ -152,6 +152,7 @@
   if (config.productionOnly === true) {
     $("environmentSelect").value = "production"
     $("environmentSelect").disabled = true
+    $("connectionPanel").hidden = true
     $("environmentField").hidden = true
     $("supabaseUrl").value = config.supabaseUrl || "https://tiadwapduhfqgadwzobw.supabase.co"
     $("supabaseKey").value = config.apiKey || ""
